@@ -1,0 +1,74 @@
+.form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.email,
+.password {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+
+
+}
+
+.password {
+    position: relative;
+}
+
+.password .eye {
+    position: absolute;
+    right: 14px;
+    top: 37px;
+    cursor: pointer;
+}
+
+#email {
+    box-shadow: 2px 2px 2px #888888;
+}
+
+label {
+    color: black;
+    font-size: .9rem;
+    font-weight: 300;
+    padding-bottom: 7px;
+
+}
+
+input {
+    padding: 11px;
+    color: black;
+    border-radius: 10px;
+    border: 1px solid grey;
+    width: 300px;
+    background-color: #F7FBFF;
+}
+
+.forget {
+    text-decoration: none;
+    padding: 10px 0 10px 15px;
+    position: relative;
+    left: 77px;
+    bottom: 20px;
+}
+
+.forget a {
+    text-decoration: none;
+    color: blue;
+}
+
+#btnSignIn {
+    width: 300px;
+    padding: 11px;
+    background-color: #0C1421;
+    border: none;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+
+
